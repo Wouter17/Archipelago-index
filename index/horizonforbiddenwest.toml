@@ -1,0 +1,5 @@
+display_name = "Manual: Horizon Forbidden West"
+name = "Manual_HorizonForbiddenWest_TripleZ"
+
+[versions]
+"0.0.1" = { local = "../apworlds/horizonforbiddenwest.apworld" }
